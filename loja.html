@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outfits</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+header{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:32px;
+    letter-spacing:4px;
+}
+
+.banner{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+    font-size:24px;
+}
+
+h2{
+    text-align:center;
+    margin-top:60px;
+    font-size:26px;
+}
+
+.produtos{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.1);
+    text-align:center;
+    padding-bottom:20px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:12px 12px 0 0;
+}
+
+.preco{
+    color:green;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+button{
+    background:black;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:green;
+}
+
+/* GÓTICA */
+.gotica{
+    background:#111;
+    color:white;
+    padding-bottom:50px;
+}
+
+.gotica .card{
+    background:#1c1c1c;
+    color:white;
+}
+
+.gotica .preco{
+    color:#ff4d4d;
+}
+
+/* Y2K */
+.y2k{
+    background:linear-gradient(to right, #d9e4ff, #f7d9ff);
+    padding-bottom:50px;
+}
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:60px;
+}
+</style>
+</head>
+
+<body>
+
+<header>OUTFITS</header>
+
+<div class="banner">
+Nova Coleção 2026<br>
+Moda que define atitude.
+</div>
+
+<!-- CASUAL -->
+<h2>Moda Casual</h2>
+<section class="produtos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520975916090-3105956dac38">
+<h3>Camiseta Street</h3>
+<p class="preco">R$ 79,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+<h3>Calça Cargo</h3>
+<p class="preco">R$ 139,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+<h3>Moletom Premium</h3>
+<p class="preco">R$ 159,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d">
+<h3>Tênis Urban</h3>
+<p class="preco">R$ 219,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+</section>
+
+<!-- GÓTICA -->
+<section class="gotica">
+<h2>Moda Gótica</h2>
+<div class="produtos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520974735194-0f9f5eecf16b">
+<h3>Camiseta Dark Skull</h3>
+<p class="preco">R$ 89,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c">
+<h3>Moletom Black Void</h3>
+<p class="preco">R$ 179,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517841905240-472988babdf9">
+<h3>Calça Correntes</h3>
+<p class="preco">R$ 149,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d">
+<h3>Jaqueta Raven</h3>
+<p class="preco">R$ 229,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+</div>
+</section>
+
+<!-- Y2K -->
+<section class="y2k">
+<h2>Categoria Y2K</h2>
+<div class="produtos">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1495121605193-b116b5b09a19">
+<h3>Jaqueta Chrome</h3>
+<p class="preco">R$ 199,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492707892479-7bc8d5a4ee93">
+<h3>Top Glitter</h3>
+<p class="preco">R$ 89,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b">
+<h3>Calça Y2K Pink</h3>
+<p class="preco">R$ 169,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+<h3>Bolsa Holográfica</h3>
+<p class="preco">R$ 119,90</p>
+<button onclick="window.location.href='https://wa.me/5599999999999'">Comprar</button>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 Outfits | Contato: (00) 00000-0000
+</footer>
+
+</body>
+</html>
